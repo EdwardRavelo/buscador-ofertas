@@ -753,7 +753,7 @@
 <aside class="barra-lateral">
   <header class="encabezado">
     <h1>Radar Porteño</h1>
-    <p class="sello">Actualizado 23/12/2026 18:50</p>
+    <p class="sello">Actualizado 24/12/2026 18:29</p>
   </header>
 
   
@@ -777,8 +777,8 @@
             aria-selected="false"
             tabindex="-1">
       <span class="nombre-pestana">Este finde</span>
-      <span class="cuenta-pestana">0</span>
-      
+      <span class="cuenta-pestana">1</span>
+      <span class="pip" aria-label="1 nuevas"></span>
     </button>
     
     <button class="pestana" type="button" role="tab"
@@ -799,8 +799,8 @@
             aria-selected="false"
             tabindex="-1">
       <span class="nombre-pestana">Agenda</span>
-      <span class="cuenta-pestana">122</span>
-      <span class="pip" aria-label="3 nuevas"></span>
+      <span class="cuenta-pestana">118</span>
+      <span class="pip" aria-label="2 nuevas"></span>
     </button>
     
     <button class="pestana" type="button" role="tab"
@@ -811,7 +811,7 @@
             tabindex="-1">
       <span class="nombre-pestana">Ofertas</span>
       <span class="cuenta-pestana">60</span>
-      <span class="pip" aria-label="1 nuevas"></span>
+      
     </button>
     
   </div>
@@ -905,14 +905,50 @@
     </div>
 
     
+    <section class="carrusel" aria-labelledby="titulo-carrusel-este-finde">
+      <div class="barra-carrusel">
+        <span class="rotulo" id="titulo-carrusel-este-finde">Lo mejor de esta semana</span>
+        <div class="flechas">
+          <button class="flecha" data-dir="-1" type="button" aria-label="Anterior">
+            <span class="punta izq" aria-hidden="true"></span>
+          </button>
+          <button class="flecha" data-dir="1" type="button" aria-label="Siguiente">
+            <span class="punta der" aria-hidden="true"></span>
+          </button>
+        </div>
+      </div>
+
+      <div class="pista" tabindex="0" role="group" aria-label="Destacados de Este finde">
+        
+        
+        <article class="diapositiva">
+          <span class="led en-destacada" aria-hidden="true"></span><span class="solo-lectores">Agregada hace menos de 48 horas.</span>
+          <div class="cifra">9.9</div>
+          <div class="contenido-diapositiva">
+            <h2><a href="https://news.google.com/rss/articles/CBMizwJBVV95cUxPTUdSbkdtZ0FzZGhXai1vOUhoR012bElUZE02NklBb0lIY1lGM3pWbjlLbGF3ZUV1TUJEX2k5QWhVZ2NyYVYwSFB2TEFKODIyWHRFZDNCMmJTRnJxOHoxZGEtejFKOHNsb0lsNkl6RHBoRUJGTnFSSWZhSXlCN0paY240Zmg1QXJ1WmFOcXM2bV9VVzJzYlk5VHFUUWw5OGZIRkdoZ2dZYnhBZlUya05EUF9vQ0tOWnpZa1VlRUY0MXB3SjJPZ2FCaXp1NWM1LVBNbmFBV2xqbnhTZ2VZYTA5dTJRLUl3RWx5RmliaXRuUW1QNFRYbmdiTFdsdzU2VjZJWWM2LWRORWlMeV9DOVlzWDlTTmRfa2I3Q1NFV0hYVGlrX3ZUdzV2enBFdk4yd3Z3c01YbzdYdVdTWDktMXlwd2RNLUZVSGFaN2gwbnp4Yw?oc=5" target="_blank" rel="noopener noreferrer" title="Qué hacer en Buenos Aires y en los centros turísticos este fin de semana navideño: más de 50 planes para disfrutar del viernes 25 al domingo 27, con recitales, teatro, cine, streaming y muestras - FM Alpina">Qué hacer en Buenos Aires y en los centros turísticos este fin de semana navideño: más de 50 planes para disfrutar del viernes 25 al domingo 27, con recitales, teatro, cine, streaming y muestras - FM Alpina</a></h2>
+            <div class="pie-tarjeta">
+              <span class="medio">fmalpina.com.ar</span>
+              <span class="punto">&middot;</span>
+              <span>vence en 4 días</span>
+              <span class="punto">&middot;</span><a class="alterno" href="https://www.google.com/search?q=%22Qu%C3%A9+hacer+en+Buenos+Aires+y+en+los+centros+tur%C3%ADsticos+este+fin+de+semana+navide%C3%B1o%3A+m%C3%A1s+de+50+planes+para+disfrutar+del+viernes+25+al+domingo+27%2C+con+recitales%2C+teatro%2C+cine%2C+streaming+y+muestras+-+FM+Alpina%22+site%3Afmalpina.com.ar" target="_blank" rel="noopener noreferrer">buscar la nota</a>
+            </div>
+          </div>
+        </article>
+        
+        
+      </div>
+
+      
+    </section>
+    
 
     <div class="metricas">
       <div class="metrica">
-        <span class="valor">0</span>
+        <span class="valor">1</span>
         <span class="clave">en seguimiento</span>
       </div>
       <div class="metrica">
-        <span class="valor">0</span>
+        <span class="valor acento">1</span>
         <span class="clave">nuevas (48 h)</span>
       </div>
       
@@ -926,8 +962,6 @@
     </div>
 
     
-    <p class="vacio-zona">Todavia no hay agenda del finde. Los medios la publican entre jueves y viernes; el lunes esto se vacia solo.</p>
-    
 
   
   <section class="familia" data-familia="Agenda del finde">
@@ -935,18 +969,19 @@
     
 
     
-    <details class="tema" data-tema="finde-caba">
+    <details class="tema" data-tema="finde-caba" open>
       <summary>
         <span class="chevron" aria-hidden="true"></span>
         <span class="nombre-tema">Musica, teatro y arte</span>
+        <span class="marca nueva">1 nueva</span>
         
         
-        
-        
+        <span class="tope alto">9.9</span>
       </summary>
       <div class="cuerpo-tema">
         
-        <p class="vacio">Todavía nada para este tema. Se revisa en cada corrida.</p>
+        
+        <p class="vacio">Lo de este tema está en los destacados, arriba.</p>
         
       </div>
     </details>
@@ -1019,7 +1054,7 @@
             <div class="pie-tarjeta">
               <span class="medio">perfil.com</span>
               <span class="punto">&middot;</span>
-              <span>hace 9 días</span>
+              <span>hace 10 días</span>
               <span class="punto">&middot;</span><a class="alterno" href="https://www.google.com/search?q=%22Con+cine%2C+m%C3%BAsica+y+performances%2C+Buenos+Aires+vive+la+novena+edici%C3%B3n+del+Festival+Internacional+de+Arte+Queer+-+Perfil%22+site%3Aperfil.com" target="_blank" rel="noopener noreferrer">buscar la nota</a>
             </div>
           </article>
@@ -1037,7 +1072,7 @@
             <div class="pie-tarjeta">
               <span class="medio">perfil.com</span>
               <span class="punto">&middot;</span>
-              <span>hace 16 días</span>
+              <span>hace 17 días</span>
               <span class="punto">&middot;</span><a class="alterno" href="https://www.google.com/search?q=%22Chaplin+y+Buster+Keaton+vuelven+al+aire+libre%3A+tres+funciones+gratuitas+de+cine+mudo+con+m%C3%BAsica+en+vivo+en+Malba+Puertos+-+Perfil%22+site%3Aperfil.com" target="_blank" rel="noopener noreferrer">buscar la nota</a>
             </div>
           </article>
@@ -1055,7 +1090,7 @@
             <div class="pie-tarjeta">
               <span class="medio">lanacion.com.ar</span>
               <span class="punto">&middot;</span>
-              <span>hace 18 días</span>
+              <span>hace 19 días</span>
               <span class="punto">&middot;</span><a class="alterno" href="https://www.google.com/search?q=%22Cine+bajo+las+estrellas%2C+festival+de+cocina+italiana+y+m%C3%BAsica+en+vivo%3A+los+mejores+planes+para+disfrutar+el+fin+de+semana+XL+en+Buenos+Aires+-+La+Naci%C3%B3n%22+site%3Alanacion.com.ar" target="_blank" rel="noopener noreferrer">buscar la nota</a>
             </div>
           </article>
@@ -1073,7 +1108,7 @@
             <div class="pie-tarjeta">
               <span class="medio">lanacion.com.ar</span>
               <span class="punto">&middot;</span>
-              <span>hace 19 días</span>
+              <span>hace 20 días</span>
               <span class="punto">&middot;</span><a class="alterno" href="https://www.google.com/search?q=%22Ya+tiene+fecha+confirmada+el+primer+Festival+Lumi%C3%A8re+de+cine+cl%C3%A1sico+y+restaurado+en+Buenos+Aires+-+La+Naci%C3%B3n%22+site%3Alanacion.com.ar" target="_blank" rel="noopener noreferrer">buscar la nota</a>
             </div>
           </article>
@@ -1091,7 +1126,7 @@
             <div class="pie-tarjeta">
               <span class="medio">sanfernandonuestro.com.ar</span>
               <span class="punto">&middot;</span>
-              <span>hace 23 días</span>
+              <span>hace 24 días</span>
               <span class="punto">&middot;</span><a class="alterno" href="https://www.google.com/search?q=%22El+Cineclub+del+Teatro+Otamendi+presenta+el+ciclo+%E2%80%9COtros+modos+de+producci%C3%B3n%E2%80%9D+-+San+Fernando+Nuestro%22+site%3Asanfernandonuestro.com.ar" target="_blank" rel="noopener noreferrer">buscar la nota</a>
             </div>
           </article>
@@ -1109,7 +1144,7 @@
             <div class="pie-tarjeta">
               <span class="medio">infobae.com</span>
               <span class="punto">&middot;</span>
-              <span>hace 25 días</span>
+              <span>hace 26 días</span>
               <span class="punto">&middot;</span><a class="alterno" href="https://www.google.com/search?q=%22Lo+mejor+del+cine+fant%C3%A1stico+y+de+terror+de+los+festivales+Sitges+y+Biarritz+se+presenta+en+Buenos+Aires+con+funciones+gratuitas+-+Infobae%22+site%3Ainfobae.com" target="_blank" rel="noopener noreferrer">buscar la nota</a>
             </div>
           </article>
@@ -1127,7 +1162,7 @@
             <div class="pie-tarjeta">
               <span class="medio">otroscines.com</span>
               <span class="punto">&middot;</span>
-              <span>hace 25 días</span>
+              <span>hace 26 días</span>
               <span class="punto">&middot;</span><a class="alterno" href="https://www.google.com/search?q=%22Presentan+en+Buenos+Aires+lo+mejor+de+los+festivales+de+Sitges+y+Biarritz+-+Otros+Cines%22+site%3Aotroscines.com" target="_blank" rel="noopener noreferrer">buscar la nota</a>
             </div>
           </article>
@@ -1145,7 +1180,7 @@
             <div class="pie-tarjeta">
               <span class="medio">clarin.com</span>
               <span class="punto">&middot;</span>
-              <span>hace 26 días</span>
+              <span>hace 27 días</span>
               <span class="punto">&middot;</span><a class="alterno" href="https://www.google.com/search?q=%22Graciela+Borges+recibi%C3%B3+el+primer+Premio+Lumiton+en+el+Festival+Vicente+L%C3%B3pez+Ciudad+del+Cine+-+Clarin.com%22+site%3Aclarin.com" target="_blank" rel="noopener noreferrer">buscar la nota</a>
             </div>
           </article>
@@ -1163,7 +1198,7 @@
             <div class="pie-tarjeta">
               <span class="medio">malba.org.ar</span>
               <span class="punto">&middot;</span>
-              <span>hace 27 días</span>
+              <span>hace 28 días</span>
               <span class="punto">&middot;</span><a class="alterno" href="https://www.google.com/search?q=%22Malba+Puertos+y+Fundaci%C3%B3n+Medif%C3%A9+presentan+un+nuevo+ciclo+de+verano+de+cine+mudo+%2B+m%C3%BAsica+en+vivo+-+Malba%22+site%3Amalba.org.ar" target="_blank" rel="noopener noreferrer">buscar la nota</a>
             </div>
           </article>
@@ -1181,7 +1216,7 @@
             <div class="pie-tarjeta">
               <span class="medio">indiehoy.com</span>
               <span class="punto">&middot;</span>
-              <span>hace 27 días</span>
+              <span>hace 28 días</span>
               <span class="punto">&middot;</span><a class="alterno" href="https://www.google.com/search?q=%22La+bola+negra%2C+pel%C3%ADcula+de+Los+Javis%2C+tendr%C3%A1+funciones+especiales+en+Buenos+Aires+-+Indie+Hoy%22+site%3Aindiehoy.com" target="_blank" rel="noopener noreferrer">buscar la nota</a>
             </div>
           </article>
@@ -1199,7 +1234,7 @@
             <div class="pie-tarjeta">
               <span class="medio">diarioelnorte.com.ar</span>
               <span class="punto">&middot;</span>
-              <span>hace 27 días</span>
+              <span>hace 28 días</span>
               <span class="punto">&middot;</span><a class="alterno" href="https://www.google.com/search?q=%22Cine+espa%C3%B1ol+en+Buenos+Aires%3A+Semana+de+Festivales+gratis+-+Diario+El+Norte+-+San+Nicol%C3%A1s%22+site%3Adiarioelnorte.com.ar" target="_blank" rel="noopener noreferrer">buscar la nota</a>
             </div>
           </article>
@@ -1217,7 +1252,7 @@
             <div class="pie-tarjeta">
               <span class="medio">cadena3.com</span>
               <span class="punto">&middot;</span>
-              <span>hace 27 días</span>
+              <span>hace 28 días</span>
               <span class="punto">&middot;</span><a class="alterno" href="https://www.google.com/search?q=%22Cine+espa%C3%B1ol+en+Buenos+Aires%3A+festivales+de+M%C3%A1laga+y+San+Sebasti%C3%A1n+con+proyecciones+gratuitas+-+Cadena+3+Argentina%22+site%3Acadena3.com" target="_blank" rel="noopener noreferrer">buscar la nota</a>
             </div>
           </article>
@@ -1235,7 +1270,7 @@
             <div class="pie-tarjeta">
               <span class="medio">noticiasargentinas.com</span>
               <span class="punto">&middot;</span>
-              <span>hace 28 días</span>
+              <span>hace 29 días</span>
               <span class="punto">&middot;</span><a class="alterno" href="https://www.google.com/search?q=%22Los+festivales+de+cine+de+M%C3%A1laga+y+San+Sebasti%C3%A1n+en+Buenos+Aires+con+entrada+gratuita+-+Agencia+Noticias+Argentinas%22+site%3Anoticiasargentinas.com" target="_blank" rel="noopener noreferrer">buscar la nota</a>
             </div>
           </article>
@@ -1357,7 +1392,7 @@
             <div class="pie-tarjeta">
               <span class="medio">ecosistemastartup.com</span>
               <span class="punto">&middot;</span>
-              <span>hace 4 días</span>
+              <span>hace 5 días</span>
               <span class="punto">&middot;</span><a class="alterno" href="https://www.google.com/search?q=%22CABA%3A+cursos+de+IA+gratis+con+certificado+hasta+el+31%2F12+-+El+Ecosistema+Startup%22+site%3Aecosistemastartup.com" target="_blank" rel="noopener noreferrer">buscar la nota</a>
             </div>
           </div>
@@ -1373,7 +1408,7 @@
             <div class="pie-tarjeta">
               <span class="medio">diarioconurbano.com.ar</span>
               <span class="punto">&middot;</span>
-              <span>ayer</span>
+              <span>hace 2 días</span>
               <span class="punto">&middot;</span><a class="alterno" href="https://www.google.com/search?q=%22La+UNaB+lanz%C3%B3+un+curso+de+verano+gratuito%2C+virtual+y+autogestionado+sobre+inteligencia+artificial+-+Diario+Conurbano%22+site%3Adiarioconurbano.com.ar" target="_blank" rel="noopener noreferrer">buscar la nota</a>
             </div>
           </div>
@@ -1389,7 +1424,7 @@
             <div class="pie-tarjeta">
               <span class="medio">soybibliotecario.blogspot.com</span>
               <span class="punto">&middot;</span>
-              <span>hace 4 días</span>
+              <span>hace 5 días</span>
               
             </div>
           </div>
@@ -1405,7 +1440,7 @@
             <div class="pie-tarjeta">
               <span class="medio">elancasti.com.ar</span>
               <span class="punto">&middot;</span>
-              <span>ayer</span>
+              <span>hace 2 días</span>
               <span class="punto">&middot;</span><a class="alterno" href="https://www.google.com/search?q=%22Firmaron+convenios+para+brindar+asesoramiento+jur%C3%ADdico+gratuito+y+cursos+de+ingl%C3%A9s+en+Catamarca+-+El+Ancasti%22+site%3Aelancasti.com.ar" target="_blank" rel="noopener noreferrer">buscar la nota</a>
             </div>
           </div>
@@ -1421,7 +1456,7 @@
             <div class="pie-tarjeta">
               <span class="medio">foro3d.com</span>
               <span class="punto">&middot;</span>
-              <span>hace 3 días</span>
+              <span>hace 4 días</span>
               <span class="punto">&middot;</span><a class="alterno" href="https://www.google.com/search?q=%22Anadolu+%C3%9Cniversitesi+y+BTK+Akademi+lanzan+certificaci%C3%B3n+en+IA+abierta+a+todos+-+Foro3D%22+site%3Aforo3d.com" target="_blank" rel="noopener noreferrer">buscar la nota</a>
             </div>
           </div>
@@ -1460,11 +1495,11 @@
 
     <div class="metricas">
       <div class="metrica">
-        <span class="valor">122</span>
+        <span class="valor">118</span>
         <span class="clave">en seguimiento</span>
       </div>
       <div class="metrica">
-        <span class="valor acento">3</span>
+        <span class="valor acento">2</span>
         <span class="clave">nuevas (48 h)</span>
       </div>
       
@@ -1477,12 +1512,12 @@
       
       
       <div class="metrica">
-        <span class="valor">10</span>
+        <span class="valor">9</span>
         <span class="clave">Cultura porteña</span>
       </div>
       
       <div class="metrica">
-        <span class="valor">112</span>
+        <span class="valor">109</span>
         <span class="clave">Formación</span>
       </div>
       
@@ -1526,7 +1561,7 @@
             <div class="pie-tarjeta">
               <span class="medio">infobae.com</span>
               <span class="punto">&middot;</span>
-              <span>hace 19 días</span>
+              <span>hace 20 días</span>
               <span class="punto">&middot;</span><a class="alterno" href="https://www.google.com/search?q=%22Las+librer%C3%ADas+independientes+argentinas+celebran+su+d%C3%ADa+con+ferias%2C+talleres%2C+lecturas+y+m%C3%BAsica+en+vivo+en+Buenos+Aires+y+siete+provincias+-+Infobae%22+site%3Ainfobae.com" target="_blank" rel="noopener noreferrer">buscar la nota</a>
             </div>
           </article>
@@ -1544,7 +1579,7 @@
             <div class="pie-tarjeta">
               <span class="medio">g5noticias.cl</span>
               <span class="punto">&middot;</span>
-              <span>hace 29 días</span>
+              <span>hace 1 mes</span>
               <span class="punto">&middot;</span><a class="alterno" href="https://www.google.com/search?q=%22Con+talleres%2C+m%C3%BAsica+y+poes%C3%ADa+la+comunidad+porte%C3%B1a+celebr%C3%B3+los+35+a%C3%B1os+de+la+Librer%C3%ADa+Crisis+-+G5noticias%22+site%3Ag5noticias.cl" target="_blank" rel="noopener noreferrer">buscar la nota</a>
             </div>
           </article>
@@ -1562,7 +1597,7 @@
             <div class="pie-tarjeta">
               <span class="medio">radiofestival.cl</span>
               <span class="punto">&middot;</span>
-              <span>hace 29 días</span>
+              <span>hace 1 mes</span>
               <span class="punto">&middot;</span><a class="alterno" href="https://www.google.com/search?q=%22Con+talleres%2C+m%C3%BAsica+y+poes%C3%ADa+la+comunidad+Porte%C3%B1a+celebr%C3%B3+los+35+a%C3%B1os+de+la+Librer%C3%ADa+Crisis+-+Radio+Festival%22+site%3Aradiofestival.cl" target="_blank" rel="noopener noreferrer">buscar la nota</a>
             </div>
           </article>
@@ -1598,7 +1633,7 @@
             <div class="pie-tarjeta">
               <span class="medio">radiobuenosaires.com.ar</span>
               <span class="punto">&middot;</span>
-              <span>hace 8 días</span>
+              <span>hace 9 días</span>
               <span class="punto">&middot;</span><a class="alterno" href="https://www.google.com/search?q=%22Comienza+el+Festival+Internacional+de+Artes+Electr%C3%B3nicas+en+CABA+-+Radio+Buenos+Aires+AM+1350%22+site%3Aradiobuenosaires.com.ar" target="_blank" rel="noopener noreferrer">buscar la nota</a>
             </div>
           </article>
@@ -1616,7 +1651,7 @@
             <div class="pie-tarjeta">
               <span class="medio">perfil.com</span>
               <span class="punto">&middot;</span>
-              <span>hace 9 días</span>
+              <span>hace 10 días</span>
               <span class="punto">&middot;</span><a class="alterno" href="https://www.google.com/search?q=%22Con+cine%2C+m%C3%BAsica+y+performances%2C+Buenos+Aires+vive+la+novena+edici%C3%B3n+del+Festival+Internacional+de+Arte+Queer+-+Perfil%22+site%3Aperfil.com" target="_blank" rel="noopener noreferrer">buscar la nota</a>
             </div>
           </article>
@@ -1633,7 +1668,7 @@
         <span class="nombre-tema">Teatro gratis</span>
         
         
-        <span class="cuenta-tema">4</span>
+        <span class="cuenta-tema">3</span>
         <span class="tope alto">10.0</span>
       </summary>
       <div class="cuerpo-tema">
@@ -1652,7 +1687,7 @@
             <div class="pie-tarjeta">
               <span class="medio">infobae.com</span>
               <span class="punto">&middot;</span>
-              <span>hace 25 días</span>
+              <span>hace 26 días</span>
               <span class="punto">&middot;</span><a class="alterno" href="https://www.google.com/search?q=%22Lo+mejor+del+cine+fant%C3%A1stico+y+de+terror+de+los+festivales+Sitges+y+Biarritz+se+presenta+en+Buenos+Aires+con+funciones+gratuitas+-+Infobae%22+site%3Ainfobae.com" target="_blank" rel="noopener noreferrer">buscar la nota</a>
             </div>
           </article>
@@ -1670,7 +1705,7 @@
             <div class="pie-tarjeta">
               <span class="medio">fmalpina.com.ar</span>
               <span class="punto">&middot;</span>
-              <span>hace 25 días</span>
+              <span>hace 26 días</span>
               <span class="punto">&middot;</span><a class="alterno" href="https://www.google.com/search?q=%22La+Semana+de+Cine+Latinoamericano+vuelve+a+Buenos+Aires+con+cinco+d%C3%ADas+de+pel%C3%ADculas+y+funciones+gratuitas+-+FM+Alpina%22+site%3Afmalpina.com.ar" target="_blank" rel="noopener noreferrer">buscar la nota</a>
             </div>
           </article>
@@ -1688,26 +1723,8 @@
             <div class="pie-tarjeta">
               <span class="medio">cadena3.com</span>
               <span class="punto">&middot;</span>
-              <span>hace 28 días</span>
+              <span>hace 29 días</span>
               <span class="punto">&middot;</span><a class="alterno" href="https://www.google.com/search?q=%22Buenos+Aires+celebra+el+Teatro+Independiente+con+funciones+gratis%2C+a+la+gorra+y+descuentos+-+Cadena+3+Argentina%22+site%3Acadena3.com" target="_blank" rel="noopener noreferrer">buscar la nota</a>
-            </div>
-          </article>
-          
-          
-          
-          <article class="tarjeta normal" data-nuevo="no">
-            <div class="fila-superior">
-              
-              
-              <span class="cifra-chica alto">9.5</span>
-              
-            </div>
-            <h3><a href="https://news.google.com/rss/articles/CBMimgFBVV95cUxOak9Ib3djVmduX2hJU1dwLWk4aEFsaUtMcFMtQVJXR21vYmdTSi1XVnFqWmRxVnB0dnpWNzBkaW1mSEpTeWw2eWNyQ3VuYVR2UEdEZnVOX3pIVTRtTk1nclFSUFlHRC1Ja2JvOVpzbXVYTTR5RmtlU0RaVEN2T2VidnJsMUZQb3J1a0FqcU9zdnJBLTBRR1RKNDFn?oc=5" target="_blank" rel="noopener noreferrer">El lago de los cisnes en el Teatro Argentino: funciones gratuitas - Música Clásica Buenos Aires</a></h3>
-            <div class="pie-tarjeta">
-              <span class="medio">musicaclasica.com.ar</span>
-              <span class="punto">&middot;</span>
-              <span>hace 1 mes</span>
-              <span class="punto">&middot;</span><a class="alterno" href="https://www.google.com/search?q=%22El+lago+de+los+cisnes+en+el+Teatro+Argentino%3A+funciones+gratuitas+-+M%C3%BAsica+Cl%C3%A1sica+Buenos+Aires%22+site%3Amusicaclasica.com.ar" target="_blank" rel="noopener noreferrer">buscar la nota</a>
             </div>
           </article>
           
@@ -1771,7 +1788,7 @@
             <div class="pie-tarjeta">
               <span class="medio">news.lavx.hu</span>
               <span class="punto">&middot;</span>
-              <span>hace 15 días</span>
+              <span>hace 16 días</span>
               <span class="punto">&middot;</span><a class="alterno" href="https://www.google.com/search?q=%22Google+y+Kaggle+lanzan+un+curso+intensivo+gratuito+de+evaluaci%C3%B3n+de+IA+para+enero+de+2027+-+news.lavx.hu%22+site%3Anews.lavx.hu" target="_blank" rel="noopener noreferrer">buscar la nota</a>
             </div>
           </article>
@@ -1789,7 +1806,7 @@
             <div class="pie-tarjeta">
               <span class="medio">qpasa.com</span>
               <span class="punto">&middot;</span>
-              <span>hace 16 días</span>
+              <span>hace 17 días</span>
               <span class="punto">&middot;</span><a class="alterno" href="https://www.google.com/search?q=%22Santander+regala+un+curso+de+ChatGPT+en+espa%C3%B1ol+con+certificado+y+sin+l%C3%ADmite+de+cupos+-+QPASA%22+site%3Aqpasa.com" target="_blank" rel="noopener noreferrer">buscar la nota</a>
             </div>
           </article>
@@ -1807,7 +1824,7 @@
             <div class="pie-tarjeta">
               <span class="medio">t.co</span>
               <span class="punto">&middot;</span>
-              <span>hace 17 días</span>
+              <span>hace 18 días</span>
               <span class="punto">&middot;</span><a class="alterno" href="https://www.google.com/search?q=%22Dub%C3%A1i+lanza+un+curso+en+l%C3%ADnea+para+dominar+la+inteligencia+artificial%2C+sin+costo+y+con+certificado+-+Howl.Link%22+site%3At.co" target="_blank" rel="noopener noreferrer">buscar la nota</a>
             </div>
           </article>
@@ -1825,7 +1842,7 @@
             <div class="pie-tarjeta">
               <span class="medio">qpasa.com</span>
               <span class="punto">&middot;</span>
-              <span>hace 19 días</span>
+              <span>hace 20 días</span>
               <span class="punto">&middot;</span><a class="alterno" href="https://www.google.com/search?q=%22Uruguay+tiene+un+curso+gratis+de+inteligencia+artificial+abierto+hasta+el+20+de+diciembre+-+QPASA%22+site%3Aqpasa.com" target="_blank" rel="noopener noreferrer">buscar la nota</a>
             </div>
           </article>
@@ -1843,7 +1860,7 @@
             <div class="pie-tarjeta">
               <span class="medio">diariodelavega.com</span>
               <span class="punto">&middot;</span>
-              <span>hace 22 días</span>
+              <span>hace 23 días</span>
               <span class="punto">&middot;</span><a class="alterno" href="https://www.google.com/search?q=%22La+inteligencia+artificial+re%C3%BAne+a+230+inscritos+en+el+nuevo+curso+gratuito+de+la+UNED+en+Torrevieja+-+Diario+de+la+Vega%22+site%3Adiariodelavega.com" target="_blank" rel="noopener noreferrer">buscar la nota</a>
             </div>
           </article>
@@ -1861,7 +1878,7 @@
             <div class="pie-tarjeta">
               <span class="medio">todotorrevieja.es</span>
               <span class="punto">&middot;</span>
-              <span>hace 22 días</span>
+              <span>hace 23 días</span>
               <span class="punto">&middot;</span><a class="alterno" href="https://www.google.com/search?q=%22Curso+gratuito+de+inteligencia+artificial+en+Torrevieja+-+todo+torrevieja%22+site%3Atodotorrevieja.es" target="_blank" rel="noopener noreferrer">buscar la nota</a>
             </div>
           </article>
@@ -1879,7 +1896,7 @@
             <div class="pie-tarjeta">
               <span class="medio">infovegabaja.com</span>
               <span class="punto">&middot;</span>
-              <span>hace 23 días</span>
+              <span>hace 24 días</span>
               <span class="punto">&middot;</span><a class="alterno" href="https://www.google.com/search?q=%22La+IA+re%C3%BAnea+a+230+inscritos+en+el+nuevo+curso+gratuito+de+la+UNED+en+Torrevieja+-+Info+Vegabaja%22+site%3Ainfovegabaja.com" target="_blank" rel="noopener noreferrer">buscar la nota</a>
             </div>
           </article>
@@ -1897,7 +1914,7 @@
             <div class="pie-tarjeta">
               <span class="medio">webadictos.com</span>
               <span class="punto">&middot;</span>
-              <span>hace 27 días</span>
+              <span>hace 28 días</span>
               <span class="punto">&middot;</span><a class="alterno" href="https://www.google.com/search?q=%22Cursos+de+IA+gratis+de+Anthropic%2C+Google%2C+Microsoft+y+OpenAI%2C+y+cu%C3%A1l+tomar+primero+-+WebAdictos%22+site%3Awebadictos.com" target="_blank" rel="noopener noreferrer">buscar la nota</a>
             </div>
           </article>
@@ -2311,7 +2328,7 @@
             <div class="pie-tarjeta">
               <span class="medio">businessinsider.es</span>
               <span class="punto">&middot;</span>
-              <span>hace 1 mes</span>
+              <span>hace 2 meses</span>
               <span class="punto">&middot;</span><a class="alterno" href="https://www.google.com/search?q=%22C%C3%B3mo+formarse+en+inteligencia+artificial%3A+IBM+ofrece+cursos+gratis+con+certificado+-+Business+Insider+Espa%C3%B1a%22+site%3Abusinessinsider.es" target="_blank" rel="noopener noreferrer">buscar la nota</a>
             </div>
           </article>
@@ -3157,7 +3174,7 @@
             <div class="pie-tarjeta">
               <span class="medio">qpasa.com</span>
               <span class="punto">&middot;</span>
-              <span>hace 3 meses</span>
+              <span>hace 4 meses</span>
               <span class="punto">&middot;</span><a class="alterno" href="https://www.google.com/search?q=%22IBM+ofrece+curso+gratis+de+inteligencia+artificial+para+toda+Latinoam%C3%A9rica+-+qpasa.com%22+site%3Aqpasa.com" target="_blank" rel="noopener noreferrer">buscar la nota</a>
             </div>
           </article>
@@ -3175,7 +3192,7 @@
             <div class="pie-tarjeta">
               <span class="medio">qpasa.com</span>
               <span class="punto">&middot;</span>
-              <span>hace 3 meses</span>
+              <span>hace 4 meses</span>
               <span class="punto">&middot;</span><a class="alterno" href="https://www.google.com/search?q=%22Microsoft+y+LinkedIn+dan+certificaci%C3%B3n+gratis+en+liderazgo+con+IA+-+qpasa.com%22+site%3Aqpasa.com" target="_blank" rel="noopener noreferrer">buscar la nota</a>
             </div>
           </article>
@@ -3316,9 +3333,9 @@
       <summary>
         <span class="chevron" aria-hidden="true"></span>
         <span class="nombre-tema">Inglés</span>
-        <span class="marca nueva">2 nuevas</span>
+        <span class="marca nueva">1 nueva</span>
         
-        <span class="cuenta-tema">22</span>
+        <span class="cuenta-tema">19</span>
         <span class="tope alto">9.7</span>
       </summary>
       <div class="cuerpo-tema">
@@ -3326,10 +3343,10 @@
         <div class="grilla ">
           
           
-          <article class="tarjeta normal" data-nuevo="si">
+          <article class="tarjeta normal" data-nuevo="no">
             <div class="fila-superior">
               
-              <span class="led" aria-hidden="true"></span><span class="solo-lectores">Agregada hace menos de 48 horas.</span>
+              
               <span class="cifra-chica bajo">7.6</span>
               
             </div>
@@ -3337,7 +3354,7 @@
             <div class="pie-tarjeta">
               <span class="medio">infobonaerenses.com.ar</span>
               <span class="punto">&middot;</span>
-              <span>hace 11 días</span>
+              <span>hace 12 días</span>
               <span class="punto">&middot;</span><a class="alterno" href="https://www.google.com/search?q=%22Bol%C3%ADvar+tendr%C3%A1+un+Laboratorio+de+Idiomas+con+cursos+de+ingl%C3%A9s+y+chino+mandar%C3%ADn+en+el+CRUB+-+Infobonaerenses%22+site%3Ainfobonaerenses.com.ar" target="_blank" rel="noopener noreferrer">buscar la nota</a>
             </div>
           </article>
@@ -3355,7 +3372,7 @@
             <div class="pie-tarjeta">
               <span class="medio">lt7noticias.com</span>
               <span class="punto">&middot;</span>
-              <span>hace 13 días</span>
+              <span>hace 14 días</span>
               <span class="punto">&middot;</span><a class="alterno" href="https://www.google.com/search?q=%22Abrieron+las+inscripciones+para+estudiar+idiomas+en+la+Extensi%C3%B3n+de+la+UNNE+-+LT7Noticias%22+site%3Alt7noticias.com" target="_blank" rel="noopener noreferrer">buscar la nota</a>
             </div>
           </article>
@@ -3373,7 +3390,7 @@
             <div class="pie-tarjeta">
               <span class="medio">comunicaciontucuman.gob.ar</span>
               <span class="punto">&middot;</span>
-              <span>hace 14 días</span>
+              <span>hace 15 días</span>
               <span class="punto">&middot;</span><a class="alterno" href="https://www.google.com/search?q=%22Finaliz%C3%B3+el+primer+a%C3%B1o+del+curso+de+ingl%C3%A9s+para+los+polic%C3%ADas+-+Comunicaci%C3%B3n+Tucum%C3%A1n%22+site%3Acomunicaciontucuman.gob.ar" target="_blank" rel="noopener noreferrer">buscar la nota</a>
             </div>
           </article>
@@ -3391,7 +3408,7 @@
             <div class="pie-tarjeta">
               <span class="medio">cronista.com</span>
               <span class="punto">&middot;</span>
-              <span>hace 19 días</span>
+              <span>hace 20 días</span>
               <span class="punto">&middot;</span><a class="alterno" href="https://www.google.com/search?q=%22Hasta+el+31+de+diciembre%3A+una+Universidad+de+EE.UU.+ofrece+un+curso+gratis+para+aprender+ingl%C3%A9s+y+tener+entrevistas+laborales+-+El+Cronista%22+site%3Acronista.com" target="_blank" rel="noopener noreferrer">buscar la nota</a>
             </div>
           </article>
@@ -3409,7 +3426,7 @@
             <div class="pie-tarjeta">
               <span class="medio">perspectivasur.com</span>
               <span class="punto">&middot;</span>
-              <span>hace 25 días</span>
+              <span>hace 26 días</span>
               <span class="punto">&middot;</span><a class="alterno" href="https://www.google.com/search?q=%22Idiomas%2C+arte+y+memoria%3A+La+UNQ+ofrece+m%C3%A1s+de+40+cursos+gratis+para+adultos+mayores+-+Perspectiva+Sur%22+site%3Aperspectivasur.com" target="_blank" rel="noopener noreferrer">buscar la nota</a>
             </div>
           </article>
@@ -3643,62 +3660,8 @@
             <div class="pie-tarjeta">
               <span class="medio">villena.es</span>
               <span class="punto">&middot;</span>
-              <span>hace 2 meses</span>
+              <span>hace 3 meses</span>
               <span class="punto">&middot;</span><a class="alterno" href="https://www.google.com/search?q=%22La+Escuela+Oficial+de+Idiomas+ofrece+en+Villena+240+plazas+de+los+cursos+de+ingl%C3%A9s+desde+el+nivel+b%C3%A1sico+al+C1+-+Ayuntamiento+de+Villena%22+site%3Avillena.es" target="_blank" rel="noopener noreferrer">buscar la nota</a>
-            </div>
-          </article>
-          
-          
-          
-          <article class="tarjeta normal" data-nuevo="no">
-            <div class="fila-superior">
-              
-              
-              <span class="cifra-chica medio">8.5</span>
-              
-            </div>
-            <h3><a href="https://news.google.com/rss/articles/CBMihgFBVV95cUxPSFFwSFJsTlFkYXNoZ0xrd3N5ZGJjbm9NVmd0MjJzSFdIcjdiWUJNT05mdk9GTDVGSGNuazMyaVN6b3lvNVRSZ2RSQnRWTkFweFRzVE1feEFXT1BjVWhiT2xBVUNrSnFkSzF5Z1FVNWxabVNJZHN6cEhicnhLTGlQVnBNZ2Jjdw?oc=5" target="_blank" rel="noopener noreferrer">Inscripciones abiertas para realizar un curso de inglés especializado en el sector de energía y minerales - Universidad Nacional de Cuyo</a></h3>
-            <div class="pie-tarjeta">
-              <span class="medio">uncuyo.edu.ar</span>
-              <span class="punto">&middot;</span>
-              <span>hace 3 meses</span>
-              <span class="punto">&middot;</span><a class="alterno" href="https://www.google.com/search?q=%22Inscripciones+abiertas+para+realizar+un+curso+de+ingl%C3%A9s+especializado+en+el+sector+de+energ%C3%ADa+y+minerales+-+Universidad+Nacional+de+Cuyo%22+site%3Auncuyo.edu.ar" target="_blank" rel="noopener noreferrer">buscar la nota</a>
-            </div>
-          </article>
-          
-          
-          
-          <article class="tarjeta normal" data-nuevo="no">
-            <div class="fila-superior">
-              
-              
-              <span class="cifra-chica alto">9.0</span>
-              
-            </div>
-            <h3><a href="https://news.google.com/rss/articles/CBMikgFBVV95cUxOY2h5VmR6djc5R1dMR2tLNWpEa0Z3WjhaYTBRR1c1U2hlc2hfUUNYTGRNTXo3R25nTHRsT0F1TW40Z1pEM242U1UwWFFFeUR3dEV3Ny1mdjBRd3NBaXV2cmZCODhsbjEwSVotZUJzZUVsREpCTDdOQy1xbmswOFp0QWVZLUhWQjROZVNwdDdTMnF5UQ?oc=5" target="_blank" rel="noopener noreferrer">Nuevo curso gratuito de Inglés Técnico para el mundo IT - elsello.info</a></h3>
-            <div class="pie-tarjeta">
-              <span class="medio">elsello.info</span>
-              <span class="punto">&middot;</span>
-              <span>hace 3 meses</span>
-              <span class="punto">&middot;</span><a class="alterno" href="https://www.google.com/search?q=%22Nuevo+curso+gratuito+de+Ingl%C3%A9s+T%C3%A9cnico+para+el+mundo+IT+-+elsello.info%22+site%3Aelsello.info" target="_blank" rel="noopener noreferrer">buscar la nota</a>
-            </div>
-          </article>
-          
-          
-          
-          <article class="tarjeta normal" data-nuevo="no">
-            <div class="fila-superior">
-              
-              
-              <span class="cifra-chica bajo">7.5</span>
-              
-            </div>
-            <h3><a href="https://news.google.com/rss/articles/CBMioAFBVV95cUxPQXd2UTMzYkNPRl9xY0h2Wmo5VDFkUGtSR1JpV2ZNZ1hoN20tOVhFNERaQk5TQ0w2bGJwLV9nMWd4aFBfRmd1eGFwdktzYWlyTVRMYU5hNnVVYTd3NWQtWXplUUVTSWtDYUlqT2s4Z0Y2UEJSTFplX3ZONUJFdm1oa2hsUFZ6RUtKbUhVT3VMNHYwcVg4UnB2VGdxTk51OXVR?oc=5" target="_blank" rel="noopener noreferrer">Nuevo curso gratuito de Inglés Técnico para el mundo IT - madariaga.gob.ar</a></h3>
-            <div class="pie-tarjeta">
-              <span class="medio">madariaga.gob.ar</span>
-              <span class="punto">&middot;</span>
-              <span>hace 3 meses</span>
-              <span class="punto">&middot;</span><a class="alterno" href="https://www.google.com/search?q=%22Nuevo+curso+gratuito+de+Ingl%C3%A9s+T%C3%A9cnico+para+el+mundo+IT+-+madariaga.gob.ar%22+site%3Amadariaga.gob.ar" target="_blank" rel="noopener noreferrer">buscar la nota</a>
             </div>
           </article>
           
@@ -3892,13 +3855,13 @@
         <span class="clave">en seguimiento</span>
       </div>
       <div class="metrica">
-        <span class="valor acento">1</span>
+        <span class="valor">0</span>
         <span class="clave">nuevas (48 h)</span>
       </div>
       
       
       <div class="metrica">
-        <span class="valor calor">12</span>
+        <span class="valor calor">48</span>
         <span class="clave">vencen en 7 días</span>
       </div>
       
@@ -3980,7 +3943,7 @@
                 
                 <span class="vigencia semana">
                   vence 31/12
-                  <em>· vence en 8 días</em>
+                  <em>· vence en 7 días</em>
                 </span>
               </div>
             </div>
@@ -4043,7 +4006,7 @@
                 
                 <span class="vigencia semana">
                   vence 31/12
-                  <em>· vence en 8 días</em>
+                  <em>· vence en 7 días</em>
                 </span>
               </div>
             </div>
@@ -4106,7 +4069,7 @@
                 
                 <span class="vigencia semana">
                   vence 31/12
-                  <em>· vence en 8 días</em>
+                  <em>· vence en 7 días</em>
                 </span>
               </div>
             </div>
@@ -4173,7 +4136,7 @@
                 
                 <span class="vigencia semana">
                   vence 31/12
-                  <em>· vence en 8 días</em>
+                  <em>· vence en 7 días</em>
                 </span>
               </div>
             </div>
@@ -4236,7 +4199,7 @@
                 
                 <span class="vigencia semana">
                   vence 31/12
-                  <em>· vence en 8 días</em>
+                  <em>· vence en 7 días</em>
                 </span>
               </div>
             </div>
@@ -4299,7 +4262,7 @@
                 
                 <span class="vigencia semana">
                   vence 31/12
-                  <em>· vence en 8 días</em>
+                  <em>· vence en 7 días</em>
                 </span>
               </div>
             </div>
@@ -4362,7 +4325,7 @@
                 
                 <span class="vigencia semana">
                   vence 31/12
-                  <em>· vence en 8 días</em>
+                  <em>· vence en 7 días</em>
                 </span>
               </div>
             </div>
@@ -4425,7 +4388,7 @@
                 
                 <span class="vigencia semana">
                   vence 31/12
-                  <em>· vence en 8 días</em>
+                  <em>· vence en 7 días</em>
                 </span>
               </div>
             </div>
@@ -4488,7 +4451,7 @@
                 
                 <span class="vigencia semana">
                   vence 31/12
-                  <em>· vence en 8 días</em>
+                  <em>· vence en 7 días</em>
                 </span>
               </div>
             </div>
@@ -4551,7 +4514,7 @@
                 
                 <span class="vigencia semana">
                   vence 31/12
-                  <em>· vence en 8 días</em>
+                  <em>· vence en 7 días</em>
                 </span>
               </div>
             </div>
@@ -4614,7 +4577,7 @@
                 
                 <span class="vigencia semana">
                   vence 31/12
-                  <em>· vence en 8 días</em>
+                  <em>· vence en 7 días</em>
                 </span>
               </div>
             </div>
@@ -4672,7 +4635,7 @@
                 
                 <span class="vigencia semana">
                   vence 31/12
-                  <em>· vence en 8 días</em>
+                  <em>· vence en 7 días</em>
                 </span>
               </div>
             </div>
@@ -4730,7 +4693,7 @@
                 
                 <span class="vigencia semana">
                   vence 31/12
-                  <em>· vence en 8 días</em>
+                  <em>· vence en 7 días</em>
                 </span>
               </div>
             </div>
@@ -4793,7 +4756,7 @@
                 
                 <span class="vigencia semana">
                   vence 31/12
-                  <em>· vence en 8 días</em>
+                  <em>· vence en 7 días</em>
                 </span>
               </div>
             </div>
@@ -4856,7 +4819,7 @@
                 
                 <span class="vigencia semana">
                   vence 31/12
-                  <em>· vence en 8 días</em>
+                  <em>· vence en 7 días</em>
                 </span>
               </div>
             </div>
@@ -4919,7 +4882,7 @@
                 
                 <span class="vigencia semana">
                   vence 31/12
-                  <em>· vence en 8 días</em>
+                  <em>· vence en 7 días</em>
                 </span>
               </div>
             </div>
@@ -4985,7 +4948,7 @@
                 
                 <span class="vigencia semana">
                   vence 31/12
-                  <em>· vence en 8 días</em>
+                  <em>· vence en 7 días</em>
                 </span>
               </div>
             </div>
@@ -5018,69 +4981,6 @@
             
             <button class="voltear" type="button"
                     aria-expanded="false" aria-controls="dorso-bbva-18"
-                    aria-label="Ver la letra chica de Supermercados Vea QR Modo">
-              <span aria-hidden="true">i</span>
-            </button>
-            <div class="caras">
-            <div class="cara cara-frente">
-            
-            <div class="tapa">
-              <div class="encabezado-promo">
-                
-                <div class="identidad">
-                  <h3 class="comercio">Supermercados Vea QR Modo</h3>
-                  <span class="plastico">Tarjetas de crédito y débito BBVA</span>
-                </div>
-                
-              </div>
-
-              
-              <div class="beneficio">
-                <span class="pct">20%</span>
-                
-              </div>
-              
-
-              <div class="pie-promo">
-                <span class="tope">Tope $25.000</span>
-                
-                <span class="vigencia semana">
-                  vence 31/12
-                  <em>· vence en 8 días</em>
-                </span>
-              </div>
-            </div>
-            </div>
-
-            
-            <div class="cara cara-dorso" id="dorso-bbva-18" aria-hidden="true">
-              <h4 class="titulo-dorso">Supermercados Vea QR Modo</h4>
-              <dl class="letra-chica">
-                
-                <div><dt>Vigencia</dt><dd>01/07 al 31/12</dd></div>
-                
-                
-                <div><dt>Aplica con</dt><dd>Tarjetas de crédito y débito BBVA</dd></div>
-                
-                
-                <div><dt>Tope</dt><dd>$25.000</dd></div>
-                
-                
-                
-                <div><dt>Encaje</dt><dd>5.5 · senal: promocion</dd></div>
-              </dl>
-              <a class="enlace-dorso" href="https://www.bbva.com.ar/beneficios/" target="_blank" rel="noopener noreferrer" tabindex="-1">Ver en bbva.com.ar</a>
-            </div>
-            </div>
-          </article>
-          
-          
-          
-          
-          <article class="tarjeta promo volteable semana" data-nuevo="no">
-            
-            <button class="voltear" type="button"
-                    aria-expanded="false" aria-controls="dorso-bbva-19"
                     aria-label="Ver la letra chica de Cabify">
               <span aria-hidden="true">i</span>
             </button>
@@ -5109,14 +5009,14 @@
                 
                 <span class="vigencia semana">
                   vence 31/12
-                  <em>· vence en 8 días</em>
+                  <em>· vence en 7 días</em>
                 </span>
               </div>
             </div>
             </div>
 
             
-            <div class="cara cara-dorso" id="dorso-bbva-19" aria-hidden="true">
+            <div class="cara cara-dorso" id="dorso-bbva-18" aria-hidden="true">
               <h4 class="titulo-dorso">Cabify</h4>
               <dl class="letra-chica">
                 
@@ -5125,6 +5025,69 @@
                 
                 <div><dt>Aplica con</dt><dd>Tarjetas de crédito BBVA</dd></div>
                 
+                
+                
+                
+                <div><dt>Encaje</dt><dd>5.5 · senal: promocion</dd></div>
+              </dl>
+              <a class="enlace-dorso" href="https://www.bbva.com.ar/beneficios/" target="_blank" rel="noopener noreferrer" tabindex="-1">Ver en bbva.com.ar</a>
+            </div>
+            </div>
+          </article>
+          
+          
+          
+          
+          <article class="tarjeta promo volteable normal" data-nuevo="no">
+            
+            <button class="voltear" type="button"
+                    aria-expanded="false" aria-controls="dorso-bbva-19"
+                    aria-label="Ver la letra chica de Supermercados Vea QR Modo">
+              <span aria-hidden="true">i</span>
+            </button>
+            <div class="caras">
+            <div class="cara cara-frente">
+            
+            <div class="tapa">
+              <div class="encabezado-promo">
+                
+                <div class="identidad">
+                  <h3 class="comercio">Supermercados Vea QR Modo</h3>
+                  <span class="plastico">Tarjetas de crédito y débito BBVA</span>
+                </div>
+                
+              </div>
+
+              
+              <div class="beneficio">
+                <span class="pct">20%</span>
+                
+              </div>
+              
+
+              <div class="pie-promo">
+                <span class="tope">Tope $25.000</span>
+                
+                <span class="vigencia normal">
+                  vence 31/01
+                  
+                </span>
+              </div>
+            </div>
+            </div>
+
+            
+            <div class="cara cara-dorso" id="dorso-bbva-19" aria-hidden="true">
+              <h4 class="titulo-dorso">Supermercados Vea QR Modo</h4>
+              <dl class="letra-chica">
+                
+                <div><dt>Vigencia</dt><dd>01/07 al 31/01</dd></div>
+                
+                
+                <div><dt>Aplica con</dt><dd>Tarjetas de crédito y débito BBVA</dd></div>
+                
+                
+                <div><dt>Tope</dt><dd>$25.000</dd></div>
                 
                 
                 
@@ -5152,11 +5115,11 @@
     
 
     
-    <details class="tema" data-tema="pelota-futbol" open>
+    <details class="tema" data-tema="pelota-futbol">
       <summary>
         <span class="chevron" aria-hidden="true"></span>
         <span class="nombre-tema">Pelota de futbol</span>
-        <span class="marca nueva">1 nueva</span>
+        
         
         <span class="cuenta-tema">32</span>
         <span class="tope medio">8.0</span>
@@ -5202,7 +5165,7 @@
                 <span class="senal">solo 1 día por semana</span>
                 <span class="vigencia caliente">
                   vence 25/12
-                  <em>· vence en 2 días</em>
+                  <em>· vence mañana</em>
                 </span>
               </div>
             </div>
@@ -5274,7 +5237,7 @@
                 <span class="senal">solo 1 día por semana</span>
                 <span class="vigencia semana">
                   vence 29/12
-                  <em>· vence en 6 días</em>
+                  <em>· vence en 5 días</em>
                 </span>
               </div>
             </div>
@@ -5346,7 +5309,7 @@
                 <span class="senal">solo 1 día por semana</span>
                 <span class="vigencia semana">
                   vence 29/12
-                  <em>· vence en 6 días</em>
+                  <em>· vence en 5 días</em>
                 </span>
               </div>
             </div>
@@ -5414,7 +5377,7 @@
                 <span class="senal">solo 1 día por semana</span>
                 <span class="vigencia semana">
                   vence 29/12
-                  <em>· vence en 6 días</em>
+                  <em>· vence en 5 días</em>
                 </span>
               </div>
             </div>
@@ -5482,7 +5445,7 @@
                 <span class="senal">solo 1 día por semana</span>
                 <span class="vigencia semana">
                   vence 29/12
-                  <em>· vence en 6 días</em>
+                  <em>· vence en 5 días</em>
                 </span>
               </div>
             </div>
@@ -5550,7 +5513,7 @@
                 <span class="senal">solo 1 día por semana</span>
                 <span class="vigencia semana">
                   vence 29/12
-                  <em>· vence en 6 días</em>
+                  <em>· vence en 5 días</em>
                 </span>
               </div>
             </div>
@@ -5618,7 +5581,7 @@
                 <span class="senal">solo 1 día por semana</span>
                 <span class="vigencia semana">
                   vence 29/12
-                  <em>· vence en 6 días</em>
+                  <em>· vence en 5 días</em>
                 </span>
               </div>
             </div>
@@ -5686,7 +5649,7 @@
                 <span class="senal">solo 1 día por semana</span>
                 <span class="vigencia semana">
                   vence 29/12
-                  <em>· vence en 6 días</em>
+                  <em>· vence en 5 días</em>
                 </span>
               </div>
             </div>
@@ -5754,7 +5717,7 @@
                 <span class="senal">solo 1 día por semana</span>
                 <span class="vigencia semana">
                   vence 29/12
-                  <em>· vence en 6 días</em>
+                  <em>· vence en 5 días</em>
                 </span>
               </div>
             </div>
@@ -5822,7 +5785,7 @@
                 <span class="senal">solo 1 día por semana</span>
                 <span class="vigencia semana">
                   vence 29/12
-                  <em>· vence en 6 días</em>
+                  <em>· vence en 5 días</em>
                 </span>
               </div>
             </div>
@@ -5890,7 +5853,7 @@
                 <span class="senal">solo 1 día por semana</span>
                 <span class="vigencia semana">
                   vence 29/12
-                  <em>· vence en 6 días</em>
+                  <em>· vence en 5 días</em>
                 </span>
               </div>
             </div>
@@ -5958,7 +5921,7 @@
                 <span class="senal">solo 1 día por semana</span>
                 <span class="vigencia semana">
                   vence 29/12
-                  <em>· vence en 6 días</em>
+                  <em>· vence en 5 días</em>
                 </span>
               </div>
             </div>
@@ -6026,7 +5989,7 @@
                 
                 <span class="vigencia semana">
                   vence 31/12
-                  <em>· vence en 8 días</em>
+                  <em>· vence en 7 días</em>
                 </span>
               </div>
             </div>
@@ -6094,7 +6057,7 @@
                 
                 <span class="vigencia semana">
                   vence 31/12
-                  <em>· vence en 8 días</em>
+                  <em>· vence en 7 días</em>
                 </span>
               </div>
             </div>
@@ -6162,7 +6125,7 @@
                 <span class="senal">solo 1 día por semana</span>
                 <span class="vigencia semana">
                   vence 31/12
-                  <em>· vence en 8 días</em>
+                  <em>· vence en 7 días</em>
                 </span>
               </div>
             </div>
@@ -6234,7 +6197,7 @@
                 <span class="senal">solo 1 día por semana</span>
                 <span class="vigencia semana">
                   vence 31/12
-                  <em>· vence en 8 días</em>
+                  <em>· vence en 7 días</em>
                 </span>
               </div>
             </div>
@@ -6306,7 +6269,7 @@
                 <span class="senal">solo 1 día por semana</span>
                 <span class="vigencia semana">
                   vence 31/12
-                  <em>· vence en 8 días</em>
+                  <em>· vence en 7 días</em>
                 </span>
               </div>
             </div>
@@ -6378,7 +6341,7 @@
                 <span class="senal">solo 1 día por semana</span>
                 <span class="vigencia semana">
                   vence 31/12
-                  <em>· vence en 8 días</em>
+                  <em>· vence en 7 días</em>
                 </span>
               </div>
             </div>
@@ -6450,7 +6413,7 @@
                 <span class="senal">solo 1 día por semana</span>
                 <span class="vigencia semana">
                   vence 31/12
-                  <em>· vence en 8 días</em>
+                  <em>· vence en 7 días</em>
                 </span>
               </div>
             </div>
@@ -6978,7 +6941,7 @@
           
           
           
-          <article class="tarjeta promo volteable normal" data-nuevo="si">
+          <article class="tarjeta promo volteable normal" data-nuevo="no">
             
             <button class="voltear" type="button"
                     aria-expanded="false" aria-controls="dorso-pelota-futbol-27"
@@ -6999,7 +6962,7 @@
                   <h3 class="comercio">Best Deportes</h3>
                   <span class="plastico">Tarjetas de crédito BBVA</span>
                 </div>
-                <span class="marca nueva">nueva</span>
+                
               </div>
 
               
@@ -7307,7 +7270,7 @@
                 
                 <span class="vigencia semana">
                   vence 31/12
-                  <em>· vence en 8 días</em>
+                  <em>· vence en 7 días</em>
                 </span>
               </div>
             </div>
@@ -7371,7 +7334,7 @@
                 
                 <span class="vigencia semana">
                   vence 31/12
-                  <em>· vence en 8 días</em>
+                  <em>· vence en 7 días</em>
                 </span>
               </div>
             </div>
@@ -7435,7 +7398,7 @@
                 
                 <span class="vigencia semana">
                   vence 31/12
-                  <em>· vence en 8 días</em>
+                  <em>· vence en 7 días</em>
                 </span>
               </div>
             </div>
@@ -7499,7 +7462,7 @@
                 
                 <span class="vigencia semana">
                   vence 31/12
-                  <em>· vence en 8 días</em>
+                  <em>· vence en 7 días</em>
                 </span>
               </div>
             </div>
@@ -7563,7 +7526,7 @@
                 
                 <span class="vigencia semana">
                   vence 31/12
-                  <em>· vence en 8 días</em>
+                  <em>· vence en 7 días</em>
                 </span>
               </div>
             </div>
@@ -7627,7 +7590,7 @@
                 
                 <span class="vigencia semana">
                   vence 31/12
-                  <em>· vence en 8 días</em>
+                  <em>· vence en 7 días</em>
                 </span>
               </div>
             </div>
@@ -7670,7 +7633,7 @@
     El puntaje mide qué tan bien encaja con el tema, no la calidad de lo que ofrece.
     <em>hace N días</em> es cuándo se publicó la nota, no cuándo cierra la inscripción;
     <em>vence</em> sí es una fecha real que declara la fuente.
-    <br>Se archivaron 462 avisos vencidos.
+    <br>Se archivaron 466 avisos vencidos.
   </footer>
 </main>
 
